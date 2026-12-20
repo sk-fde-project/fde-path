@@ -1,0 +1,21 @@
+message,expected_category
+"Hi, can I book a Model Y test drive this Saturday in Braunschweig?",test_drive
+"My Model 3 touchscreen froze twice today, I need help ASAP.",service_issue
+"CONGRATS!! Click here to claim your free gift card!!!",spam
+"What would you give me for my 2022 VW Golf if I switch to a Model 3?",trade_in
+"How much does the Model Y Long Range cost with leasing right now?",price_question
+"I waited 40 minutes at your store yesterday and nobody even said hello.",complaint
+"Can I test drive a Model 3 Performance next Friday afternoon?",test_drive
+"My charge port door won't open in the cold, can service look at it?",service_issue
+"We offer cheap SEO backlinks for car dealerships, reply now!",spam
+"Do you accept a 2020 BMW 3 Series as a trade-in toward a Model Y?",trade_in
+"Is there any 0% financing promo on the Model 3 this quarter?",price_question
+"You promised a callback on Tuesday and I still haven't heard back.",complaint
+"When will Cybercab be available in Germany, and what will it cost?",price_question
+"My Model Y trunk makes a loud grinding noise when closing.",service_issue
+"Can my wife and I book a back-to-back test drive in Model 3 and Model Y?",test_drive
+"Win a free iPhone 18 today by clicking this link!",spam
+"Could I trade in my old Model 3 for the new Model Y?",trade_in
+"The delivery date moved three times with zero explanation—unacceptable.",complaint
+"Any news on Roadster pricing or reservation slots in Europe?",price_question
+"Looking to try out the Cybertruck or Model Y this weekend if available.",test_drive
