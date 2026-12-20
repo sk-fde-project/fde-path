@@ -1,0 +1,13 @@
+{
+  "by_model": {
+    "Model Y": 2,
+    "Model 3": 2,
+    "Roadster": 1,
+    "Cybercab": 1
+  },
+  "by_status": {
+    "booked": 3,
+    "new": 2,
+    "completed": 1
+  }
+}
