@@ -30,3 +30,6 @@ Model IDs are hardcoded in each script (`claude-haiku-5-5`, `claude-sonnet-5-5`)
 - `git ls-files` also lists `Documents/FDE Path/week01/...`, a nested copy of the week 1 files. The real week 1 files are at `week01/`. Treat the nested copy as an accidental artifact unless the user says otherwise.
 - `requirements.txt` pins `openai`, but no script in the repo imports it.
 - `.venv/` is local and gitignored. Do not commit it.
+
+- In Tesla examples, only use Model 3, Model Y, Cybercab, Cybertruck, and Roadster.
+- Default to claude-haiku-5-5 in code to keep API costs low.
