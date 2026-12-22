@@ -37,7 +37,9 @@ def answer(question, chunks):
     reply = next(b.text for b in resp.content if b.type == "text").strip()
     print(f"Q: {question}")
     print(f"Retrieved: {[h['source'] for h in hits]}")
-    print(f"A: {reply}\n" + "-" * 50)
+    cost = (resp.usage.input_tokens * 0.10 + resp.usage.output_tokens * 0.50) / 1_000_000
+    print(f"A: {reply}")
+    print(f"[tokens -> in: {resp.usage.input_tokens}, out: {resp.usage.output_tokens} | cost: ${cost:.6f}]\n" + "-" * 50)
 
 chunks = load_chunks()
 for q in [
